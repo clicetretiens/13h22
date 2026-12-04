@@ -25,7 +25,9 @@ nav a:hover{background:var(--soft)}
 nav a[aria-current=page]{box-shadow:0 -3px 0 var(--or) inset}
 main{padding-block:clamp(24px,4vw,56px)}
 h1,h2,h3{font-family:"IBM Plex Mono",monospace;letter-spacing:-.02em;line-height:1.1;margin:0}
-h1{font-size:clamp(28px,3.6vw,42px);font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(24px,3vw,35px);font-weight:600;margin-bottom:16px}
+.pill{display:inline-flex;align-items:center;gap:8px;font:600 14px "IBM Plex Mono",monospace;color:var(--or2);border:1.5px solid var(--or);border-radius:999px;padding:6px 14px;margin:0 0 16px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--or)}
 h2{font-size:clamp(26px,3.4vw,36px);font-weight:600;margin-bottom:14px}
 h3{font-size:24px;font-weight:600}
 p{margin:0 0 12px;max-width:68ch}
@@ -113,7 +115,8 @@ section[hidden]{display:none}
   <div class="hero">
     <h1 style="margin:0">Des applis Android utiles, construites pas à pas.</h1>
     <div>
-      <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves et les choristes, sans publicité ni pistage.</p>
+      <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves et les choristes.</p>
+      <p class="pill">Sans publicité · sans pistage</p><br>
       <a class="cta" href="#accueil-applis">Voir les 3 applis ↓</a>
     </div>
   </div>
