@@ -1,0 +1,276 @@
+<title>13h22</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="img/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday : une petite maison d'applis, nette et directe
+   IDEA un chantier numérique : ce qui est construit est propre, ce qui vient se dessine en pixels
+   PICTURE le logo 13h22 en grand, puis chaque appli avec sa barre de chantier (idée, développement, test, Google Play)
+   COLOUR papier #f5f2ea, encre #1b1b1b, orange #ff5a1f (charte validée)
+   TYPE IBM Plex Mono pour titres et chiffres, IBM Plex Sans pour le texte
+   LAYOUT onglets en haut ; accueil = logo + phrase, puis les 3 applis en colonnes ; téléphone = une colonne */
+:root{color-scheme:light;--bg:#f5f2ea;--ink:#1b1b1b;--mut:#5d5a52;--line:#d3cec1;--or:#ff5a1f;--or2:#c2410c;--soft:#ebe7dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1480px;margin:0 auto;padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1.5px solid var(--ink);position:sticky;top:0;background:var(--bg);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:10px}
+.home{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 22px/1 "IBM Plex Mono",monospace;letter-spacing:-.02em}
+.home img{height:clamp(84px,9vw,128px);width:auto;display:block}
+nav{display:flex;gap:2px;flex-wrap:nowrap}
+nav .sm{display:none}
+nav a{font:500 17px "IBM Plex Mono",monospace;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;min-height:44px;display:flex;align-items:center}
+nav a:hover{background:var(--soft)}
+nav a[aria-current=page]{box-shadow:0 -3px 0 var(--or) inset}
+main{padding-block:clamp(24px,4vw,56px)}
+h1,h2,h3{font-family:"IBM Plex Mono",monospace;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,3.6vw,42px);font-weight:600;margin-bottom:16px}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:600;margin-bottom:14px}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:end;padding-bottom:clamp(28px,4vw,48px);border-bottom:1.5px dashed var(--line)}
+.hero .lede{font-size:19px;line-height:1.5}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font:600 16px "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--or);border-radius:8px;padding:12px 18px;min-height:46px;text-decoration:none}
+.cta:hover{background:#ff7340}
+.ghost{background:transparent;border:1.5px solid var(--ink)}
+.ghost:hover{background:var(--soft)}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(28px,4vw,48px)}
+.app{border:2px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:#fffdf8}
+.vis{aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden}
+.vis img{display:block;width:100%;height:100%;object-fit:contain}
+.v1{background:#fff}.v1 img{padding:4%}
+.v2{background:#fff}
+.v3{background:#110b0e;position:relative}.v3 img{width:100%;height:100%;object-fit:cover}
+.v3 span{position:absolute;left:18px;bottom:14px;font:600 34px/1 Georgia,serif;color:#f5ece6;letter-spacing:-.01em}
+.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.for{color:var(--mut);font-size:15px;margin:0}
+.app ul{margin:0;padding-left:1.1em}
+.app li{margin-bottom:4px}
+.app li::marker{color:var(--or)}
+.tag{font-style:normal;color:var(--mut)}
+.prog{margin-top:auto;padding-top:12px;border-top:1.5px dashed var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.steps i{height:10px;border:1.4px solid var(--ink);opacity:.35}
+.steps i.f{background:var(--ink);opacity:1;border-color:var(--ink)}
+.steps i.n{background:var(--or);border-color:var(--or);opacity:1}
+.sl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;font:500 12.5px/1.3 "IBM Plex Mono",monospace;color:var(--mut);margin-top:6px}
+.sl b{color:var(--ink);font-weight:600}
+.st{font:600 15px "IBM Plex Mono",monospace;margin:0 0 8px}
+.st em{font-style:normal;background:var(--or);padding:1px 6px;border-radius:4px}
+.join{margin-top:clamp(28px,4vw,48px);border:2px dashed var(--or);border-radius:12px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.join h3{font-size:22px;margin-bottom:8px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.per{border:2px solid var(--ink);border-radius:12px;padding:22px;background:#fffdf8}
+.per .r{font:500 14px "IBM Plex Mono",monospace;color:var(--or2);margin:6px 0 12px}
+.ph{display:flex;gap:18px;align-items:center;margin-bottom:4px}
+.story{max-width:72ch;margin-bottom:8px}
+.story p{font-size:17px}
+.story .lead{font:500 clamp(19px,2.2vw,23px)/1.4 "IBM Plex Mono",monospace;letter-spacing:-.01em;border-left:4px solid var(--or);padding-left:16px;margin-bottom:18px}
+.ini{width:112px;height:112px;border-radius:50%;flex:none;display:grid;place-items:center;border:2px dashed var(--or2);font:600 34px 'IBM Plex Mono',monospace;color:var(--mut);background:#fffdf8}
+.ph img{width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ink),4px 4px 0 2px var(--or)}
+.clock{margin:26px 0 0;padding:clamp(20px,3vw,30px);background:var(--ink);color:var(--bg);border-radius:12px}
+.ch{font-size:20px;margin-bottom:16px}
+.mir{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.mir>div+div{border-left:1.5px dashed #5d5a52;padding-left:28px}
+.clock .mir p{margin-top:10px}
+.clock .cf{margin:22px 0 0;padding-top:16px;border-top:1.5px dashed #5d5a52;color:#d3cec1;max-width:none}
+@media(max-width:640px){.mir{grid-template-columns:1fr}.mir>div+div{border-left:0;padding-left:0;border-top:1.5px dashed #5d5a52;padding-top:20px}}
+.clock b{font:600 clamp(34px,5vw,52px)/1 "IBM Plex Mono",monospace;letter-spacing:-.02em}
+.clock b span{color:var(--or)}
+.clock p{margin:0;max-width:52ch}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:18px}
+.box{border:2px solid var(--ink);border-radius:12px;padding:22px;background:#fffdf8}
+.big{font:600 clamp(26px,3.4vw,34px)/1.1 "IBM Plex Mono",monospace;letter-spacing:-.01em;white-space:nowrap;color:var(--ink);text-decoration-color:var(--or);text-decoration-thickness:3px;text-underline-offset:5px}
+.lbl{font:500 14px "IBM Plex Mono",monospace;color:var(--mut);margin-bottom:8px}
+.wip{display:inline-block;border:1.5px dashed var(--or2);color:var(--or2);font-weight:600;border-radius:6px;padding:1px 8px;font-size:15px}
+dl{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:10px 22px;margin:18px 0 0}
+dt{font-weight:600}
+dd{margin:0}
+.legal h3{font-size:19px;margin:28px 0 10px}
+.note{color:var(--mut);font-size:14px}
+footer{border-top:1.5px solid var(--ink);padding-block:22px;font-size:14px;color:var(--mut)}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--ink)}
+.sl2{font:500 14px "IBM Plex Mono",monospace}.sl2 i{display:inline-block;width:.5em;height:1.05em;background:var(--or);vertical-align:-.15em;margin-left:1px}
+a{color:var(--ink);text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+section[hidden]{display:none}
+@media(max-width:960px){.apps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.apps .app:first-child{grid-column:1/-1}.apps .app:first-child .vis{aspect-ratio:21/9}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.duo,.cards{grid-template-columns:1fr}.join{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+@media(max-width:600px){.apps{grid-template-columns:1fr}.apps .app:first-child .vis{aspect-ratio:16/10}nav a{padding:8px 9px;font-size:14px}.home img{height:54px}.bar{flex-wrap:nowrap;gap:8px}nav .lg{display:none}nav .sm{display:inline}nav a{padding:8px 8px;font-size:14px}}
+</style>
+
+<header><div class="in bar">
+  <a class="home" href="#accueil"><img src="img/logo-13h22.svg" alt="13h22, l’heure de l’App" width="233" height="128"></a>
+  <nav aria-label="Menu">
+    <a href="#accueil"><span class="lg">Les a</span><span class="sm">A</span>pplis</a>
+    <a href="#nous"><span class="lg">Qui sommes-nous</span><span class="sm">Nous</span></a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main class="in">
+<section id="p-accueil">
+  <div class="hero">
+    <h1 style="margin:0">Des applis Android utiles, construites pas à pas.</h1>
+    <div>
+      <p class="lede">13h22 conçoit des applications pour réviser ses leçons et pour chanter en chœur. Pas de publicité, pas de pistage : des outils simples, faits pour servir.</p>
+      <a class="cta" href="#accueil-applis">Voir les 3 applis ↓</a>
+    </div>
+  </div>
+
+  <div class="apps" id="accueil-applis">
+    <article class="app">
+      <div class="vis v1"><img src="img/clic-retiens-logo.png" alt="Logo Clic & Retiens"></div>
+      <div class="body">
+        <h3>Clic &amp; Retiens</h3>
+        <p class="for">Du CP au CM2, pour les enfants et leurs parents</p>
+        <p>On prend la leçon en photo, l’appli en fait une fiche et un quiz. L’enfant révise en alternant travail et petits jeux.</p>
+        <ul>
+          <li>Collée aux vraies leçons de la classe</li>
+          <li>Garde en mémoire les erreurs pour y revenir</li>
+          <li>Sans publicité ni pistage, temps d’écran réglé par le parent</li>
+        </ul>
+        <div class="prog">
+          <p class="st"><em>En test fermé</em></p>
+          <div class="steps" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="n"></i><i></i></div>
+          <div class="sl"><span>Idée</span><span>Dévelop­pement</span><b>Test</b><span>Google Play</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="app">
+      <div class="vis v2"><img src="img/clic-retiens-plus.png" alt="Icône Clic & Retiens +"></div>
+      <div class="body">
+        <h3>Clic &amp; Retiens +</h3>
+        <p class="for">De la 6e à la terminale, dans une seule appli</p>
+        <p>L’élève photographie son cours, l’appli le découpe en notions et pose les bonnes questions, quelques minutes par jour.</p>
+        <ul>
+          <li>On choisit sa classe à la première ouverture</li>
+          <li>Questions sur 3 niveaux : reconnaître, retrouver, utiliser</li>
+          <li>Sans publicité, sans jeux ni avatar</li>
+        </ul>
+        <div class="prog">
+          <p class="st">En construction · après Clic &amp; Retiens</p>
+          <div class="steps" aria-hidden="true"><i class="f"></i><i class="n"></i><i></i><i></i></div>
+          <div class="sl"><span>Idée</span><b>Dévelop­pement</b><span>Test</span><span>Google Play</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="app">
+      <div class="vis v3"><img src="img/lutrin.png" alt="Les 4 rubans de Lutrin, un par pupitre"></div>
+      <div class="body">
+        <h3>Lutrin</h3>
+        <p class="for">Pour les choristes et leurs chefs de chœur · <i class="tag">« Enregistre, range, chante. »</i></p>
+        <p>Tout ce qu’il faut pour travailler sa partie entre deux répétitions.</p>
+        <ul>
+          <li><b>M’enregistrer</b> : prises rangées par chant et par pupitre, ralenti sans changer la hauteur, boucle</li>
+          <li><b>Superposer des voix</b> : chanter au casque sur les autres pupitres</li>
+          <li><b>Entendre la partition</b> chantée pupitre par pupitre par des voix de synthèse, créées à partir de nos propres voix</li>
+        </ul>
+        <div class="prog">
+          <p class="st">En construction · Android d’abord</p>
+          <div class="steps" aria-hidden="true"><i class="f"></i><i class="n"></i><i></i><i></i></div>
+          <div class="sl"><span>Idée</span><b>Dévelop­pement</b><span>Test</span><span>Google Play</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="join">
+    <div>
+      <h3>Testez Clic &amp; Retiens avant tout le monde</h3>
+      <p style="margin:0">Vous avez un enfant en primaire et un téléphone Android ? Nous cherchons des familles pour le test fermé sur Google Play. Appelez-nous ou envoyez un SMS au 06 99 02 40 55.</p>
+    </div>
+    <a class="cta" href="tel:+33699024055">Devenir testeur</a>
+  </div>
+</section>
+
+<section id="p-nous" hidden>
+  <h2>Notre histoire</h2>
+  <div class="story">
+    <p class="lead">Nous sommes partis de nos propres besoins, de ce qui nous manquait comme parents et comme chef de chœur. C’est de là qu’est née l’envie de créer nos applis.</p>
+    <p>Tout a commencé à la maison. Un soir, pour aider notre fille à réviser, Samuel a pris sa leçon en photo et en a tiré un petit quiz. Amélie a tout de suite vu qu’il y avait là une vraie appli à faire. Nous l’avons construite ensemble, notre fille l’a testée : Clic &amp; Retiens était né.</p>
+    <p>En chemin, Samuel a découvert le plaisir de créer des applications, et il a eu envie de continuer. Chef de chœur, il voyait aussi ce qui manquait aux chorales : c’est ainsi qu’est né Lutrin. Puis on nous a demandé la même chose que Clic &amp; Retiens pour le collège et le lycée : ce sera Clic &amp; Retiens +.</p>
+    <p>13h22 reste une aventure de famille. Notre fille teste, Amélie fait des essais et des retours, Samuel construit.</p>
+  </div>
+  <div class="duo">
+    <div class="per">
+      <div class="ph"><span class="ini" aria-hidden="true">SZ</span><div><h3>Samuel Zaroukian</h3>
+      <div class="r" style="margin-bottom:0">Fondateur · musicien · chef de chœur</div></div></div>
+      <p style="margin:12px 0 0">Musicien et chef de chœur depuis 30 ans, Samuel conçoit et construit les applis de 13h22.</p>
+    </div>
+    <div class="per">
+      <div class="ph"><span class="ini" aria-hidden="true">A</span><div><h3>Amélie</h3>
+      <div class="r" style="margin-bottom:0">Comédienne · metteuse en scène · mezzo-soprano</div></div></div>
+      <p style="margin:12px 0 0">Comédienne, metteuse en scène et mezzo-soprano, Amélie est aussi professeure de théâtre. C’est elle qui a vu la première qu’il fallait faire de Clic &amp; Retiens une vraie appli. Elle teste, fait ses retours et s’occupe de la communication.</p>
+    </div>
+  </div>
+  <div class="clock">
+    <h3 class="ch">Pourquoi 13h22 ?</h3>
+    <div class="mir">
+      <div><b>22h<span>:</span>13</b><p>C’est l’heure où nous commencions à créer en musique, une fois notre fille endormie. Un soir, Amélie a demandé l’heure : il était 22h13. Notre collectif artistique a pris ce nom.</p></div>
+      <div><b>13h<span>:</span>22</b><p>C’est son miroir : l’heure où nous laissons notre fille à l’école après le déjeuner. Le matin est pour la musique. À 13h22, place aux autres envies, dont la création d’applis.</p></div>
+    </div>
+    <p class="cf">Les mêmes personnes, deux passions, et un petit clin d’œil.</p>
+  </div>
+</section>
+
+<section id="p-contact" hidden>
+  <h2>Contact</h2>
+  <p>Une question sur une appli, envie de participer à un test ou de présenter Lutrin à votre chœur ? Le plus simple est d’appeler ou d’envoyer un SMS.</p>
+  <div class="cards">
+    <div class="box">
+      <div class="lbl">Téléphone</div>
+      <a class="big" href="tel:+33699024055">06 99 02 40 55</a>
+      <p class="note" style="margin:10px 0 0">Samuel Zaroukian. Si personne ne répond, laissez un message ou un SMS.</p>
+    </div>
+    <div class="box">
+      <div class="lbl">E-mail</div>
+      <a class="big" href="mailto:contact@13h22.fr">contact@13h22.fr</a>
+    </div>
+  </div>
+</section>
+
+<section id="p-mentions" class="legal" hidden>
+  <h2>Mentions légales</h2>
+  <dl>
+    <dt>Éditeur du site</dt><dd>Samuel Zaroukian EI, entrepreneur individuel (micro-entreprise), nom commercial 13h22</dd>
+    <dt>SIRET</dt><dd><span class="wip">en cours d’attribution</span></dd>
+    <dt>Adresse</dt><dd>8 rue du Docteur Ombras, 34660 Cournonterral</dd>
+    <dt>Téléphone</dt><dd>06 99 02 40 55</dd>
+    <dt>E-mail</dt><dd><a href="mailto:contact@13h22.fr">contact@13h22.fr</a></dd>
+    <dt>Directeur de la publication</dt><dd>Samuel Zaroukian</dd>
+    <dt>Hébergeur</dt><dd>GitHub Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
+  </dl>
+  <h3>Propriété intellectuelle</h3>
+  <p>Les noms 13h22, Clic &amp; Retiens et Lutrin, les logos, textes et images de ce site appartiennent à Samuel Zaroukian. Toute reproduction sans autorisation écrite est interdite.</p>
+  <h3>Données personnelles</h3>
+  <p>Ce site ne contient aucun formulaire, ne dépose aucun cookie et ne collecte aucune donnée personnelle. Le traitement des données dans chaque appli est décrit dans sa propre politique de confidentialité, publiée sur sa fiche Google Play.</p>
+  <h3>Marques</h3>
+  <p>Android et Google Play sont des marques de Google LLC.</p>
+</section>
+</main>
+
+<footer><div class="in">
+  <span><b style="color:var(--ink)">13h22</b> <span class="sl2">l’heure de l’App<i></i></span> · Samuel Zaroukian EI</span>
+  <span><a href="#contact">Contact</a> · <a href="#mentions">Mentions légales</a></span>
+</div></footer>
+
+<script>
+{
+const P=['accueil','nous','contact','mentions'];
+function show(){
+  let h=location.hash.slice(1);
+  if(h==='accueil-applis'){h='accueil'}
+  const t=P.includes(h)?h:'accueil';
+  for(const p of P)document.getElementById('p-'+p).hidden=p!==t;
+  for(const a of document.querySelectorAll('nav a'))a.removeAttribute('aria-current');
+  for(const a of document.querySelectorAll('nav a'))if(a.getAttribute('href')==='#'+t)a.setAttribute('aria-current','page');
+  if(location.hash==='#accueil-applis')document.getElementById('accueil-applis').scrollIntoView({behavior:'smooth'});
+  else scrollTo(0,0);
+}
+addEventListener('hashchange',show);
+show();
+}
+</script>
