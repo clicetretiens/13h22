@@ -31,7 +31,7 @@ h1{font-size:clamp(24px,3vw,35px);font-weight:600;margin-bottom:16px}
 h2{font-size:clamp(26px,3.4vw,36px);font-weight:600;margin-bottom:14px}
 h3{font-size:24px;font-weight:600}
 p{margin:0 0 12px;max-width:68ch}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:end;padding-bottom:clamp(28px,4vw,48px);border-bottom:1.5px dashed var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,64px);align-items:start;padding-bottom:clamp(28px,4vw,48px);border-bottom:1.5px dashed var(--line)}
 .hero .lede{font-size:19px;line-height:1.5}
 .cta{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font:600 16px "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--or);border-radius:8px;padding:12px 18px;min-height:46px;text-decoration:none}
 .cta:hover{background:#ff7340}
@@ -113,10 +113,12 @@ section[hidden]{display:none}
 <main class="in">
 <section id="p-accueil">
   <div class="hero">
-    <h1 style="margin:0">Des applis Android utiles, construites pas à pas.</h1>
+    <div>
+      <h1>Des applis Android utiles, construites pas à pas.</h1>
+      <p class="pill" style="margin:0">Sans publicité · sans pistage</p>
+    </div>
     <div>
       <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves et les choristes.</p>
-      <p class="pill">Sans publicité · sans pistage</p><br>
       <a class="cta" href="#accueil-applis">Voir les 3 applis ↓</a>
     </div>
   </div>
