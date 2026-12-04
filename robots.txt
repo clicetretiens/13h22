@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://13h22.fr/sitemap.xml
