@@ -57,6 +57,12 @@ p{margin:0 0 12px;max-width:68ch}
 .cta:hover{background:#ff7340}
 .ghost{background:transparent;border:1.5px solid var(--ink)}
 .ghost:hover{background:var(--soft)}
+.eth{margin-top:clamp(24px,3.5vw,40px);background:var(--ink);color:#f5f2ea;border-radius:12px;padding:clamp(18px,2.6vw,28px);display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,32px);align-items:start}
+.eh{margin:0;font:600 clamp(19px,1.7vw,24px)/1.2 "IBM Plex Mono",monospace;letter-spacing:-.02em}
+.ei{display:flex;flex-direction:column;gap:4px;border-left:3px solid var(--or);padding-left:14px}
+.ei b{font:600 17px "IBM Plex Mono",monospace;color:#fff}.ei span{font-size:15px;color:#d8d3c6}
+@media(max-width:960px){.eth{grid-template-columns:1fr 1fr}.eh{grid-column:1/-1}}
+@media(max-width:600px){.eth{grid-template-columns:1fr}}
 .apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(28px,4vw,48px)}
 .app{border:2px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:#fffdf8}
 .vis{height:170px;display:grid;place-items:center;overflow:hidden;background:#fff;border-bottom:1.5px dashed var(--line);padding:24px}
@@ -140,9 +146,16 @@ section[hidden]{display:none}
       <p class="pill" style="margin:0">Sans publicité · sans pistage</p>
     </div>
     <div>
-      <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves, les choristes et les grands-parents.</p>
+      <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves, les choristes et les grands-parents, tous construits avec la même éthique.</p>
       <a class="cta" href="#accueil-applis">Voir les 4 applis ↓</a>
     </div>
+  </div>
+
+  <div class="eth">
+    <p class="eh">Notre règle, pour toutes nos applis</p>
+    <div class="ei"><b>Sans publicité</b><span>Jamais de pub, ni pour les enfants ni pour les adultes.</span></div>
+    <div class="ei"><b>Sans pistage</b><span>Nous ne suivons pas ce que vous faites dans nos applis.</span></div>
+    <div class="ei"><b>Des prix honnêtes</b><span>Des prix ronds et clairs, sans piège.</span></div>
   </div>
 
   <div class="apps" id="accueil-applis">
@@ -151,11 +164,11 @@ section[hidden]{display:none}
       <div class="body">
         <h3>Clic &amp; Retiens</h3>
         <p class="for">Du CP au CM2, pour les enfants et leurs parents</p>
-        <p>On prend la leçon en photo, l’appli en fait une fiche et un quiz. L’enfant révise en alternant travail et petits jeux.</p>
+        <p>Chaque quiz est fait à partir de la leçon que la maîtresse ou le maître a donnée à votre enfant. On la prend en photo, l’appli en tire une fiche et des questions&nbsp;: il révise exactement ce qu’il doit apprendre.</p>
         <ul>
-          <li>Collée aux vraies leçons de la classe</li>
-          <li>Garde en mémoire les erreurs pour y revenir</li>
-          <li>Sans publicité ni pistage, temps d’écran réglé par le parent</li>
+          <li>Un travail sur mesure, leçon après leçon</li>
+          <li>Ses erreurs sont gardées en mémoire pour y revenir jusqu’à ce que ce soit su</li>
+          <li>Travail et petits jeux en alternance, temps d’écran réglé par le parent</li>
         </ul>
         <div class="prog">
           <p class="st"><em>Sur Google Play · en test fermé</em></p>
@@ -169,11 +182,11 @@ section[hidden]{display:none}
       <div class="body">
         <h3>Clic &amp; Retiens +</h3>
         <p class="for">De la 6e à la terminale, dans une seule appli</p>
-        <p>L’élève photographie son cours, l’appli le découpe en notions et pose les bonnes questions, quelques minutes par jour.</p>
+        <p>L’élève photographie le cours que son professeur lui a donné. L’appli le découpe en notions et lui pose des questions sur ce qu’il doit vraiment savoir, quelques minutes par jour.</p>
         <ul>
-          <li>On choisit sa classe à la première ouverture</li>
-          <li>Questions sur 3 niveaux : reconnaître, retrouver, utiliser</li>
-          <li>Sans publicité, sans jeux ni avatar</li>
+          <li>Des révisions collées à sa classe et à ses cours</li>
+          <li>3 niveaux de questions : reconnaître, retrouver, utiliser</li>
+          <li>Pas de jeux ni d’avatar : l’essentiel, sans distraction</li>
         </ul>
         <div class="prog">
           <p class="st"><em>En développement</em> · après Clic &amp; Retiens</p>
@@ -187,11 +200,11 @@ section[hidden]{display:none}
       <div class="body">
         <h3>Voix Mix</h3>
         <p class="for">Pour les choristes et leurs chefs de chœur · <i class="tag">« Enregistre, range, chante. »</i></p>
-        <p>Tout ce qu’il faut pour travailler sa partie entre deux répétitions.</p>
+        <p>Chaque choriste travaille sa propre partie, à son rythme, entre deux répétitions.</p>
         <ul>
-          <li><b>M’enregistrer</b> : prises rangées par chant et par pupitre, ralenti sans changer la hauteur, boucle</li>
+          <li><b>M’enregistrer</b> : ses prises rangées par chant et par pupitre, ralenti sans changer la hauteur, boucle</li>
           <li><b>Superposer des voix</b> : chanter au casque sur les autres pupitres</li>
-          <li><b>Entendre la partition</b> chantée pupitre par pupitre par des voix de synthèse, créées à partir de nos propres voix</li>
+          <li><b>Entendre sa partition</b> chantée pupitre par pupitre par des voix de synthèse, créées à partir de nos propres voix</li>
         </ul>
         <div class="prog">
           <p class="st"><em>En développement</em> · Android d’abord</p>
@@ -205,11 +218,11 @@ section[hidden]{display:none}
       <div class="body">
         <h3>Le Pigeon moderne</h3>
         <p class="for">Pour un enfant ou un senior, et toute sa famille · <i class="tag">« Prenez soin de vos proches. »</i></p>
-        <p>Votre ancien téléphone a encore beaucoup à donner. Le Pigeon moderne le transforme en téléphone simple et sûr, que la famille règle à distance.</p>
+        <p>Votre ancien téléphone devient celui d’un proche, réglé pour lui par la famille, à distance.</p>
         <ul>
-          <li><b>Mode Enfant</b> : un vrai téléphone qui s’ouvre par paliers, contacts choisis par les parents, horaires École et Nuit</li>
-          <li><b>Mode Senior</b> : 6 photos des proches, on touche un visage et ça appelle, sans jamais de code</li>
-          <li><b>Appli Famille</b> : contacts, messages et réglages depuis son propre téléphone</li>
+          <li><b>Mode Enfant</b> : un vrai téléphone qui s’ouvre par paliers, avec ses contacts et ses horaires École et Nuit</li>
+          <li><b>Mode Senior</b> : les 6 photos de ses proches, on touche un visage et ça appelle, sans code</li>
+          <li><b>Appli Famille</b> : contacts, messages et réglages depuis votre propre téléphone</li>
           <li>Achat unique, sans abonnement</li>
         </ul>
         <div class="prog">
