@@ -61,8 +61,8 @@ p{margin:0 0 12px;max-width:68ch}
 .app{border:2px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:#fffdf8}
 .vis{height:170px;display:grid;place-items:center;overflow:hidden;background:#fff;border-bottom:1.5px dashed var(--line);padding:24px}
 .vis img{display:block;max-height:122px;max-width:100%;width:auto;height:auto}
-.vis.v3{padding:0;background:#110b0e}
-.v3 img{width:100%;height:100%;max-height:none;object-fit:cover}
+.v2 img,.v4 img{max-height:84px;max-width:88%}
+.v3 img{max-width:84%}
 .v3 span{position:absolute;left:18px;bottom:14px;font:600 34px/1 Georgia,serif;color:#f5ece6;letter-spacing:-.01em}
 .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .for{color:var(--mut);font-size:15px;margin:0}
@@ -70,10 +70,8 @@ p{margin:0 0 12px;max-width:68ch}
 .app li{margin-bottom:4px}
 .app li::marker{color:var(--or)}
 .tag{font-style:normal;color:var(--mut)}
-.vis.v4{background:#fff6ec}
-.v4 img{max-height:92px}
 .apps .body{padding:16px 16px 18px;font-size:15px}.apps .for{font-size:14px}.apps h3{font-size:clamp(19px,1.5vw,22px)}.apps .st{font-size:13px}.apps .sl{font-size:11px;gap:2px}
-@media(max-width:1180px){.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.vis{height:210px}.vis img{max-height:150px}.v4 img{max-height:120px}.apps .st{font-size:inherit}.apps .sl{font-size:12.5px}}
+@media(max-width:1180px){.apps{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.vis{height:210px}.vis img{max-height:150px}.v2 img,.v4 img{max-height:100px}.apps .st{font-size:inherit}.apps .sl{font-size:12.5px}}
 .prog{margin-top:auto;padding-top:12px;border-top:1.5px dashed var(--line)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
 .steps i{height:10px;border:1.4px solid var(--ink);opacity:.35}
@@ -167,7 +165,7 @@ section[hidden]{display:none}
       </div>
     </article>
     <article class="app">
-      <div class="vis v2"><img src="img/carte-clic-retiens-plus.png" alt="Icône Clic & Retiens +"></div>
+      <div class="vis v2"><img src="img/logo-clic-retiens-plus.png" alt="Logo Clic & Retiens +"></div>
       <div class="body">
         <h3>Clic &amp; Retiens +</h3>
         <p class="for">De la 6e à la terminale, dans une seule appli</p>
@@ -185,7 +183,7 @@ section[hidden]{display:none}
       </div>
     </article>
     <article class="app">
-      <div class="vis v3"><img src="img/carte-voix-mix.png" alt="Voix Mix : quatre lignes lumineuses, une par pupitre"></div>
+      <div class="vis v3"><img src="img/logo-voix-mix.png" alt="Logo Voix Mix"></div>
       <div class="body">
         <h3>Voix Mix</h3>
         <p class="for">Pour les choristes et leurs chefs de chœur · <i class="tag">« Enregistre, range, chante. »</i></p>
@@ -203,7 +201,7 @@ section[hidden]{display:none}
       </div>
     </article>
     <article class="app">
-      <div class="vis v4"><img src="img/carte-pigeon-moderne.png" alt="Logo Le Pigeon moderne : un pigeon à casquette orange, un portable dans le bec"></div>
+      <div class="vis v4"><img src="img/logo-pigeon-moderne.png" alt="Logo Le Pigeon moderne : un pigeon à casquette, un portable dans le bec"></div>
       <div class="body">
         <h3>Le Pigeon moderne</h3>
         <p class="for">Pour un enfant ou un senior, et toute sa famille · <i class="tag">« Prenez soin de vos proches. »</i></p>
