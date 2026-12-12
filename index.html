@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="13h22 conçoit des applis Android nées de nos besoins de parents et de musiciens : Clic & Retiens, Clic & Retiens +, Voix Mix. Sans publicité, sans pistage.">
+<meta name="description" content="13h22 conçoit des applis Android nées de nos besoins de parents et de musiciens : Clic & Retiens, Clic & Retiens +, Voix Mix, Le Pigeon moderne. Sans publicité, sans pistage.">
 <title>13h22 — l’heure de l’App</title>
 <link rel="canonical" href="https://13h22.fr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="13h22">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="13h22 — l’heure de l’App">
-<meta property="og:description" content="Des applis Android faites maison : Clic &amp; Retiens, Clic &amp; Retiens +, Voix Mix. Sans publicité, sans pistage.">
+<meta property="og:description" content="Des applis Android nées de nos besoins : Clic &amp; Retiens, Clic &amp; Retiens +, Voix Mix, Le Pigeon moderne. Sans publicité, sans pistage.">
 <meta property="og:url" content="https://13h22.fr/">
 <meta property="og:image" content="https://13h22.fr/img/partage/13h22.jpg">
 <meta property="og:image:width" content="1200">
@@ -57,7 +57,7 @@ p{margin:0 0 12px;max-width:68ch}
 .cta:hover{background:#ff7340}
 .ghost{background:transparent;border:1.5px solid var(--ink)}
 .ghost:hover{background:var(--soft)}
-.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(28px,4vw,48px)}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:clamp(28px,4vw,48px)}
 .app{border:2px solid var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:#fffdf8}
 .vis{height:210px;display:grid;place-items:center;overflow:hidden;background:#fff;border-bottom:1.5px dashed var(--line);padding:24px}
 .vis img{display:block;max-height:150px;max-width:100%;width:auto;height:auto}
@@ -70,6 +70,8 @@ p{margin:0 0 12px;max-width:68ch}
 .app li{margin-bottom:4px}
 .app li::marker{color:var(--or)}
 .tag{font-style:normal;color:var(--mut)}
+.vis.v4{background:#fff6ec}
+.v4 img{max-height:120px}
 .prog{margin-top:auto;padding-top:12px;border-top:1.5px dashed var(--line)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
 .steps i{height:10px;border:1.4px solid var(--ink);opacity:.35}
@@ -117,7 +119,6 @@ footer a{color:var(--ink)}
 a{color:var(--ink);text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--or);outline-offset:2px}
 section[hidden]{display:none}
-@media(max-width:960px){.apps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.apps .app:first-child{grid-column:1/-1}}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.duo,.cards{grid-template-columns:1fr}.join{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
 @media(max-width:600px){.story .lead{font-size:18px}.apps{grid-template-columns:1fr}nav a{padding:8px 9px;font-size:14px}.home img{height:62px}.bar{flex-wrap:nowrap;gap:8px}nav .lg{display:none}nav .sm{display:inline}nav a{padding:8px 8px;font-size:14px}}
 </style>
@@ -139,8 +140,8 @@ section[hidden]{display:none}
       <p class="pill" style="margin:0">Sans publicité · sans pistage</p>
     </div>
     <div>
-      <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves et les choristes.</p>
-      <a class="cta" href="#accueil-applis">Voir les 3 applis ↓</a>
+      <p class="lede">Chez 13h22, chaque appli part d’un besoin que nous avons vécu, comme parents ou comme musiciens. Des outils simples pour les familles, les élèves, les choristes et les grands-parents.</p>
+      <a class="cta" href="#accueil-applis">Voir les 4 applis ↓</a>
     </div>
   </div>
 
@@ -194,6 +195,25 @@ section[hidden]{display:none}
         </ul>
         <div class="prog">
           <p class="st"><em>En développement</em> · Android d’abord</p>
+          <div class="steps" aria-hidden="true"><i class="f"></i><i class="n"></i><i></i><i></i></div>
+          <div class="sl"><span>Idée</span><b>Dévelop­pement</b><span>Test</span><span>Google Play</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="app">
+      <div class="vis v4"><img src="img/carte-pigeon-moderne.png" alt="Logo Le Pigeon moderne : un pigeon à casquette orange, un portable dans le bec"></div>
+      <div class="body">
+        <h3>Le Pigeon moderne</h3>
+        <p class="for">Pour un enfant ou un senior, et toute sa famille · <i class="tag">« Prenez soin de vos proches. »</i></p>
+        <p>Votre ancien téléphone a encore beaucoup à donner. Le Pigeon moderne le transforme en téléphone simple et sûr, que la famille règle à distance.</p>
+        <ul>
+          <li><b>Mode Enfant</b> : un vrai téléphone qui s’ouvre par paliers, contacts choisis par les parents, horaires École et Nuit</li>
+          <li><b>Mode Senior</b> : 6 photos des proches, on touche un visage et ça appelle, sans jamais de code</li>
+          <li><b>Appli Famille</b> : contacts, messages et réglages depuis son propre téléphone</li>
+          <li>Achat unique, sans abonnement</li>
+        </ul>
+        <div class="prog">
+          <p class="st"><em>En développement</em> · Android 9 et plus</p>
           <div class="steps" aria-hidden="true"><i class="f"></i><i class="n"></i><i></i><i></i></div>
           <div class="sl"><span>Idée</span><b>Dévelop­pement</b><span>Test</span><span>Google Play</span></div>
         </div>
@@ -270,7 +290,7 @@ section[hidden]{display:none}
     <dt>Hébergeur</dt><dd>GitHub Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
   </dl>
   <h3>Propriété intellectuelle</h3>
-  <p>Les noms 13h22, Clic &amp; Retiens et Voix Mix, les logos, textes et images de ce site appartiennent à Samuel Zaroukian. Toute reproduction sans autorisation écrite est interdite.</p>
+  <p>Les noms 13h22, Clic &amp; Retiens, Voix Mix et Le Pigeon moderne, les logos, textes et images de ce site appartiennent à Samuel Zaroukian. Toute reproduction sans autorisation écrite est interdite.</p>
   <h3>Données personnelles</h3>
   <p>Ce site ne contient aucun formulaire, ne dépose aucun cookie et ne collecte aucune donnée personnelle. Le traitement des données dans chaque appli est décrit dans sa propre politique de confidentialité, publiée sur sa fiche Google Play.</p>
   <h3>Marques</h3>
